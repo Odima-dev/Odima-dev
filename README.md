@@ -1,10 +1,30 @@
-- 👋 Hi, I’m Vincent Odima.
-- 👀 I’m a Data Scientist and Machine Learning Engineer with a software development background.
-- 🌱 I’m building machine learning projects with Python, scikit-learn and TensorFlow. [See my work](https://github.com/Odima-dev/Data-Science-and-Machine-Learning)
-- 🌱 When I’m not coding I love to listen to music and play e-football.
-- 💞️ I’m looking to collaborate on data science and machine learning projects.
-- 📫 How to reach me:
-  Email: vincentodima22@gmail.com.
-  LinkedIn: [vincent-odima-5767b498](https://www.linkedin.com/in/vincent-odima-5767b498/)
-  WhatsApp: https://wa.me/254757128007
+# Hi, I'm Vincent Odima 👋
 
+### Data Scientist | Machine Learning Engineer
+
+I have a background in software engineering and telecommunications, and I build practical projects in data science and machine learning using Python.
+
+My interests include exploratory data analysis, predictive modelling, deep learning, natural language processing, computer vision, and AI model evaluation.
+
+## Technical Toolkit
+
+- **Programming:** Python, JavaScript, C
+- **Data science:** Pandas, NumPy, Matplotlib, Seaborn
+- **Machine learning:** Scikit-learn, classification, regression, clustering and model evaluation
+- **Deep learning:** TensorFlow, Keras, neural networks and CNNs
+- **Engineering:** APIs, databases, web development, Linux and Git
+
+## Featured Work
+
+- [Data Science & Machine Learning Portfolio](https://github.com/Odima-dev/Data-Science-and-Machine-Learning)
+
+## Currently Developing
+
+- End-to-end machine learning projects with reproducible workflows.
+- Stronger practical skills in PyTorch, NLP, and model evaluation.
+- Applied AI projects with clear evaluation and documentation.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/vincent-odima-5767b498/)
+- [GitHub](https://github.com/Odima-dev)
